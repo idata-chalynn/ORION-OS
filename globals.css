@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 15% 5%, rgba(47,98,208,.10), transparent 28%),
+    radial-gradient(circle at 95% 15%, rgba(199,165,106,.13), transparent 24%),
+    #F6F4EF;
+  color: #162033;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+button, input { font: inherit; }
